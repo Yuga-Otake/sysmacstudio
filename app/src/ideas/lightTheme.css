@@ -1,0 +1,122 @@
+/* ライトテーマアイデア(idea: light-theme)。
+   .ss-idea-light を ss-app-root に付与すると、theme.css で定義された
+   --ss-* CSS変数だけを上書きして全画面をライト配色に切り替える。
+   （標準テーマがダーク基調になったため、旧来のライト配色をアイデアとして提供する）
+   コンポーネント側のハードコード色は増やさず、既存の変数を再利用する構造を保つ。 */
+.ss-idea-light {
+  --ss-bg: #f0f0f0;
+  --ss-panel-bg: #ffffff;
+  --ss-border: #c0c0c0;
+  --ss-text: #1a1a1a;
+  --ss-text-muted: #6e6e6e;
+
+  --ss-menubar-bg: #f5f5f5;
+  --ss-menubar-text: #1a1a1a;
+  --ss-menubar-hover-bg: #cfe8ff;
+  --ss-toolbar-bg: #eaeaea;
+  --ss-toolbar-border: #c0c0c0;
+  --ss-toolbar-sep: #c0c0c0;
+
+  --ss-accent: #0078d4;
+  --ss-accent-text: #ffffff;
+  --ss-tab-active-bg: #ffffff;
+  --ss-tab-active-text: #1a1a1a;
+  --ss-tab-inactive-bg: #e4e4e4;
+  --ss-tab-inactive-text: #1a1a1a;
+  --ss-tab-device-focus: #cfe8ff;
+
+  --ss-panel-header-bg: #f5f5f5;
+  --ss-panel-header-text: #1a1a1a;
+  --ss-panel-header-dots: rgba(0, 0, 0, 0.1);
+
+  --ss-band-grad-start: #e4e4e4;
+  --ss-band-grad-end: #cfcfcf;
+  --ss-band-text: #1a1a1a;
+
+  --ss-tree-selected-bg: #0078d4;
+  --ss-tree-selected-text: #ffffff;
+  --ss-tree-hover-bg: #e8f1fb;
+
+  --ss-toolbox-cat-bg: #e4e4e4;
+  --ss-toolbox-cat-text: #1a1a1a;
+  --ss-toolbox-selected-bg: #cfe8ff;
+  --ss-toolbox-selected-text: #1a1a1a;
+
+  --ss-editpane-empty-bg: #ffffff;
+  --ss-editpane-empty-text: #6e6e6e;
+
+  --ss-input-bg: #ffffff;
+  --ss-input-border: #c0c0c0;
+  --ss-input-text: #1a1a1a;
+
+  --ss-grid-bg: #ffffff;
+  --ss-grid-border: #eeeeee;
+  --ss-grid-header-bg: #f5f5f5;
+  --ss-grid-text: #1a1a1a;
+
+  --ss-online-bar: #ffe14d;
+  --ss-online-text: #1a1a1a;
+
+  --ss-error: #e0201a;
+  --ss-warning: #d99a00;
+  --ss-monitor-unknown: #f5d000;
+  --ss-readonly-bg: #ffdca8;
+  --ss-error-bg: #fff5f5;
+
+  --ss-dock-preview: rgba(0, 120, 215, 0.35);
+
+  --ss-ladder-rail: #333333;
+  --ss-ladder-on: #2ecc40;
+  --ss-ladder-off: #333333;
+  --ss-ladder-comment-bg: #ffffcc;
+
+  --ss-var-global: #0057d8;
+  --ss-var-local: #1a1a1a;
+  --ss-var-mapped-bg: #e8f3ff;
+  --ss-var-network-bg: #fff0e0;
+
+  --ss-splitter-color: #f0f0f0;
+}
+
+.ss-idea-light .ss-tool-btn:hover {
+  background: #d8e8fb;
+  border-color: #99c2ec;
+}
+
+.ss-idea-light .ss-tree-row:hover,
+.ss-idea-light .ss-build-grid tr:hover td,
+.ss-idea-light .ss-vartable tr:hover td,
+.ss-idea-light .ss-toolbox-item:hover,
+.ss-idea-light .ss-ecat-node:hover,
+.ss-idea-light .ss-iomap-btn:hover,
+.ss-idea-light .ss-tasksettings-list-item:hover {
+  background: #e8f1fb;
+}
+
+.ss-idea-light .ss-online-theme .ss-toolbar {
+  background: #fff2cc;
+}
+.ss-idea-light .ss-online-theme .ss-menubar {
+  background: #fff8e1;
+}
+
+.ss-idea-light .ss-camdata-graph {
+  background: #ffffff;
+}
+
+.ss-idea-light .ss-panel-header,
+.ss-idea-light .ss-toolbox-cat-bar {
+  background: var(--ss-panel-header-bg);
+  background-image: none;
+}
+
+.ss-idea-light ::-webkit-scrollbar-track {
+  background: var(--ss-panel-bg);
+}
+.ss-idea-light ::-webkit-scrollbar-thumb {
+  background: #c8c8c8;
+  border-color: var(--ss-panel-bg);
+}
+.ss-idea-light ::-webkit-scrollbar-thumb:hover {
+  background: #adadad;
+}

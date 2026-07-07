@@ -1,0 +1,157 @@
+:root {
+  /* ベース（実機スクリーンショット2026-07-06準拠のダーク基調） */
+  --ss-bg: #1c1c1c;
+  --ss-panel-bg: #2a2a2c;
+  --ss-border: #1f1f1f;
+  --ss-text: #e8e8e8;
+  --ss-text-muted: #a8a8a8;
+
+  /* メニュー/ツールバー */
+  --ss-menubar-bg: #2d2d30;
+  --ss-menubar-text: #f1f1f1;
+  --ss-menubar-hover-bg: #3e3e42;
+  --ss-toolbar-bg: #2d2d30;
+  --ss-toolbar-border: #1c1c1c;
+  --ss-toolbar-sep: #4a4a4a;
+
+  /* アクセント/選択 */
+  --ss-accent: #3372b5;
+  --ss-accent-text: #ffffff;
+  --ss-tab-active-bg: #9cc3e5;
+  --ss-tab-active-text: #1e1e1e;
+  --ss-tab-inactive-bg: #2a2a2c;
+  --ss-tab-inactive-text: #c8c8c8;
+  --ss-tab-device-focus: #3372b5;
+
+  /* パネルタイトルバー（ドット模様付き） */
+  --ss-panel-header-bg: #35353a;
+  --ss-panel-header-text: #e8e8e8;
+  --ss-panel-header-dots: rgba(255, 255, 255, 0.16);
+
+  /* バンド見出し（明るいグレーグラデーション、ダーク中で浮く帯） */
+  --ss-band-grad-start: #c8c8c8;
+  --ss-band-grad-end: #9e9e9e;
+  --ss-band-text: #1e1e1e;
+
+  /* ツリー選択行 */
+  --ss-tree-selected-bg: #3372b5;
+  --ss-tree-selected-text: #ffffff;
+  --ss-tree-hover-bg: #35353a;
+
+  /* ツールボックス カテゴリバー / 選択行 */
+  --ss-toolbox-cat-bg: #47474b;
+  --ss-toolbox-cat-text: #f0f0f0;
+  --ss-toolbox-selected-bg: #a9ccea;
+  --ss-toolbox-selected-text: #1e1e1e;
+
+  /* エディットペイン空き領域 */
+  --ss-editpane-empty-bg: #6a6a6d;
+  --ss-editpane-empty-text: #c0c0c0;
+
+  /* 入力欄・ドロップダウン */
+  --ss-input-bg: #1e1e1e;
+  --ss-input-border: #3f3f46;
+  --ss-input-text: #f0f0f0;
+
+  /* グリッド */
+  --ss-grid-bg: #252528;
+  --ss-grid-border: #3f3f46;
+  --ss-grid-header-bg: #35353a;
+  --ss-grid-text: #e8e8e8;
+
+  /* オンライン状態 */
+  --ss-online-bar: #ffe14d;
+  --ss-online-text: #1a1a1a;
+
+  /* エラー/警告 */
+  --ss-error: #e03c31;
+  --ss-warning: #f0c400;
+  --ss-monitor-unknown: #f5d000;
+  --ss-readonly-bg: #5a4326;
+  --ss-error-bg: #4a2020;
+
+  /* ドッキングガイド */
+  --ss-dock-preview: rgba(51, 114, 181, 0.35);
+
+  /* ラダー回路 */
+  --ss-ladder-rail: #d8d8da;
+  --ss-ladder-on: #4fd15b;
+  --ss-ladder-off: #d8d8da;
+  --ss-ladder-comment-bg: #4a4720;
+
+  /* 変数の色分け */
+  --ss-var-global: #6fb2ff;
+  --ss-var-local: #e8e8e8;
+  --ss-var-mapped-bg: #223244;
+  --ss-var-network-bg: #3a3020;
+
+  /* スプリッタ */
+  --ss-splitter-color: #1f1f1f;
+
+  /* フォント */
+  --ss-font-ui: "Meiryo UI", "Yu Gothic UI", sans-serif;
+  --ss-font-code: "Consolas", "MS Gothic", monospace;
+  --ss-font-size-base: 12px;
+
+  /* 寸法 */
+  --ss-menubar-height: 26px;
+  --ss-toolbar-height: 32px;
+  --ss-statusbar-height: 22px;
+  --ss-tabbar-height: 26px;
+  --ss-panel-header-height: 22px;
+  --ss-splitter-size: 4px;
+
+  /* オンライン(シミュレーション実行中)テーマ */
+  --ss-run-accent: #ffb300;
+
+  /* ジャーニーマップ: ペルソナ色（ダーク背景上で判別しやすい彩度） */
+  --ss-persona-p1: #5aa9ff;
+  --ss-persona-p2: #4fd18a;
+  --ss-persona-p3: #f0b93a;
+  --ss-persona-p4: #d585e8;
+
+  /* ジャーニーマップ: 実装状況バッジ色 */
+  --ss-reach-ok: #4fd15b;
+  --ss-reach-partial: #f0c400;
+  --ss-reach-ng: #6a6a6d;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: var(--ss-bg);
+  color: var(--ss-text);
+  font-family: var(--ss-font-ui);
+  font-size: var(--ss-font-size-base);
+  -webkit-font-smoothing: antialiased;
+  overflow: hidden;
+}
+
+button {
+  font-family: inherit;
+  font-size: inherit;
+}
+
+::-webkit-scrollbar {
+  width: 14px;
+  height: 14px;
+}
+::-webkit-scrollbar-track {
+  background: var(--ss-panel-bg);
+}
+::-webkit-scrollbar-thumb {
+  background: #4a4d52;
+  border: 3px solid var(--ss-panel-bg);
+  border-radius: 8px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #5a5d62;
+}

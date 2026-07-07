@@ -1,0 +1,18 @@
+# OMRONマニュアルPDF（著作権あり・非公開資料、365MB超のため除外。ドキュメント側に出典ページ番号を記載済み）
+NJ_NXｼﾘｰｽﾞ/
+
+# Node / Vite（app/.gitignoreと重複するが安全のためルートにも記載）
+app/node_modules
+app/dist
+app/dist-ssr
+*.local
+
+# 作業用一時ファイル
+scratchpad/
+
+# OS / エディタ
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+.idea
